@@ -1,0 +1,35 @@
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
+!.env.example
+.site_api_key
+*.pem
+*.key
+
+# Arquivos de estado e controle gerados pelo monitor
+.arquivos_processados.txt
+.mount_id
+*.log
+
+# PDFs de laudos / amostras locais
+*.pdf
+!exemplo_*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editores e sistema operacional
+.DS_Store
+Thumbs.db
+*~
+\#*\#
+.#*
+.vscode/
+.idea/

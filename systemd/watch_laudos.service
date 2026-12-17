@@ -1,0 +1,16 @@
+[Unit]
+Description=Monitor de pasta de certificados para n8n
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=manager
+WorkingDirectory=/opt/monitor-laudos
+EnvironmentFile=-/opt/monitor-laudos/.env
+ExecStart=/bin/bash /opt/monitor-laudos/monitor_laudos.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
